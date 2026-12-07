@@ -59,7 +59,7 @@ npm test                    # 原型自身的回归，23 个用例
 
 ## 技术栈
 
-MyGo 0.9.2 提供原生窗口与 WebView，Go 负责解码、裁切、编码和写盘，前端是 TypeScript + Vite。桌面应用目前只在 macOS（Apple Silicon）上构建和验证。
+MyGo 1.0.0-beta.2 提供原生窗口与 WebView，Go 负责解码、裁切、编码和写盘，前端是 TypeScript + Vite。桌面应用目前只在 macOS（Apple Silicon）上构建和验证。
 
 ## 限制
 

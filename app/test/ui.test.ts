@@ -247,7 +247,7 @@ async function openApp(images: FixtureImage[] = []): Promise<Page> {
       };
 
       (window as any).mygo = {
-        version: "0.9.2",
+        version: "1.0.0-beta.2",
         platform: "darwin",
         windowId: 1,
         locale: "zh-Hans",

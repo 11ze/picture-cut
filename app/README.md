@@ -2,7 +2,7 @@
 
 macOS 桌面版图片裁切工具。界面移植自 `../prototype/index.html`，图片读写由 Go 负责。
 
-技术栈：MyGo 0.9.2（原生窗口 + WKWebView）、Go 1.27、TypeScript + Vite。
+技术栈：MyGo 1.0.0-beta.2（原生窗口 + WKWebView）、Go 1.27、TypeScript + Vite。
 
 ## 运行
 
